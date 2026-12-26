@@ -10,7 +10,7 @@ zApAi is an AI-powered software development assistant designed to simplify the s
 Instead of relying on a single AI response, zApAi divides the development process into four specialized roles: Architect, Programmer, Tester, and Reviewer.
 
 Each agent handles a specific stage of the workflow, helping transform a user's problem statement into a structured, generated, and reviewed code solution.
-
+![Video Description](gif.png)
 ## ✨ Key Features
 
 - **Requirement Analysis:** Understands the user's problem statement.
