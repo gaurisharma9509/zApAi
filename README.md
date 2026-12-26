@@ -83,7 +83,7 @@ zApAi/
 ├── README.md
 ├── MODELFILE
 ├── architecture.png
-├── gif.gif
+├── gif.png
 ├── img.png
 │
 └── tools/
